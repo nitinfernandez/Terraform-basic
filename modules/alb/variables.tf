@@ -1,8 +1,3 @@
-
-variable "vpc_id" {}
-variable "subnet_ids" {}
-variable "instance_id" {}
-
 variable "name" {
   type = string
 }
@@ -16,5 +11,8 @@ variable "public_subnet_ids" {
 }
 
 variable "alb_security_group_id" {
+  type = string
+}
+variable "certificate_arn" {
   type = string
 }
